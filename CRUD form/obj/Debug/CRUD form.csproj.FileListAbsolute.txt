@@ -1,0 +1,20 @@
+E:\C# Projects\CRUD Forum\CRUD form\CRUD form\bin\Debug\CRUD form.exe.config
+E:\C# Projects\CRUD Forum\CRUD form\CRUD form\bin\Debug\CRUD form.exe
+E:\C# Projects\CRUD Forum\CRUD form\CRUD form\bin\Debug\CRUD form.pdb
+E:\C# Projects\CRUD Forum\CRUD form\CRUD form\obj\Debug\CRUD form.csproj.AssemblyReference.cache
+E:\C# Projects\CRUD Forum\CRUD form\CRUD form\obj\Debug\CRUD_form.Form1.resources
+E:\C# Projects\CRUD Forum\CRUD form\CRUD form\obj\Debug\CRUD_form.Properties.Resources.resources
+E:\C# Projects\CRUD Forum\CRUD form\CRUD form\obj\Debug\CRUD form.csproj.GenerateResource.cache
+E:\C# Projects\CRUD Forum\CRUD form\CRUD form\obj\Debug\CRUD form.csproj.CoreCompileInputs.cache
+E:\C# Projects\CRUD Forum\CRUD form\CRUD form\obj\Debug\CRUD form.exe
+E:\C# Projects\CRUD Forum\CRUD form\CRUD form\obj\Debug\CRUD form.pdb
+E:\ASP.Net Projects\CRUD Forum Task 1\CRUD form\CRUD form\bin\Debug\CRUD form.exe.config
+E:\ASP.Net Projects\CRUD Forum Task 1\CRUD form\CRUD form\bin\Debug\CRUD form.exe
+E:\ASP.Net Projects\CRUD Forum Task 1\CRUD form\CRUD form\bin\Debug\CRUD form.pdb
+E:\ASP.Net Projects\CRUD Forum Task 1\CRUD form\CRUD form\obj\Debug\CRUD form.csproj.AssemblyReference.cache
+E:\ASP.Net Projects\CRUD Forum Task 1\CRUD form\CRUD form\obj\Debug\CRUD_form.Form1.resources
+E:\ASP.Net Projects\CRUD Forum Task 1\CRUD form\CRUD form\obj\Debug\CRUD_form.Properties.Resources.resources
+E:\ASP.Net Projects\CRUD Forum Task 1\CRUD form\CRUD form\obj\Debug\CRUD form.csproj.GenerateResource.cache
+E:\ASP.Net Projects\CRUD Forum Task 1\CRUD form\CRUD form\obj\Debug\CRUD form.csproj.CoreCompileInputs.cache
+E:\ASP.Net Projects\CRUD Forum Task 1\CRUD form\CRUD form\obj\Debug\CRUD form.exe
+E:\ASP.Net Projects\CRUD Forum Task 1\CRUD form\CRUD form\obj\Debug\CRUD form.pdb

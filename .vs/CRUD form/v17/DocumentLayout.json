@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ASP.Net Projects\\CRUD Forum Task 1\\CRUD form\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68C5D521-E8FE-4D96-9D23-8AC2A5F41D76}|CRUD form\\CRUD form.csproj|e:\\asp.net projects\\crud forum task 1\\crud form\\crud form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68C5D521-E8FE-4D96-9D23-8AC2A5F41D76}|CRUD form\\CRUD form.csproj|solutionrelative:crud form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68C5D521-E8FE-4D96-9D23-8AC2A5F41D76}|CRUD form\\CRUD form.csproj|E:\\ASP.Net Projects\\CRUD Forum Task 1\\CRUD form\\crud form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{68C5D521-E8FE-4D96-9D23-8AC2A5F41D76}|CRUD form\\CRUD form.csproj|solutionrelative:crud form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\ASP.Net Projects\\CRUD Forum Task 1\\CRUD form\\CRUD form\\Form1.cs",
+              "RelativeDocumentMoniker": "CRUD form\\Form1.cs",
+              "ToolTip": "E:\\ASP.Net Projects\\CRUD Forum Task 1\\CRUD form\\CRUD form\\Form1.cs",
+              "RelativeToolTip": "CRUD form\\Form1.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-06T10:59:43.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\ASP.Net Projects\\CRUD Forum Task 1\\CRUD form\\CRUD form\\Form1.cs",
+              "RelativeDocumentMoniker": "CRUD form\\Form1.cs",
+              "ToolTip": "E:\\ASP.Net Projects\\CRUD Forum Task 1\\CRUD form\\CRUD form\\Form1.cs [Design]",
+              "RelativeToolTip": "CRUD form\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-06T10:59:08.679Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

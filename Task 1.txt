@@ -1,0 +1,10 @@
+Your task is to create the Windows Forms Application that performs the CRUD (Create, Read, Update, Delete) operations on a customer database. 
+The customer data includes fields such as Id, Name and Age.
+
+Your application should connect to a SQL Server database using ADO.NET and execute the SQL queries to manage customer data. 
+It should include the following things:
+
+Add Customer: Insert customer data (Id, Name, Age).
+Update Customer: Update an existing customer’s Name and Age based on their Id.
+Delete Customer: Delete a customer’s record.
+Search Customer: Search and display customer details in a DataGridView control based on their Id.
